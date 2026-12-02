@@ -1,647 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mahmoud Nagah is a Backend Engineer specializing in PHP, Laravel, REST APIs, MySQL, backend architecture, security, performance, and scalable backend systems.">
-    <meta name="keywords" content="Backend Engineer, PHP, Laravel, REST APIs, MySQL, Backend Architecture, JWT, PHPUnit, Pest, Clean Code, SOLID">
-    <meta name="author" content="Mahmoud Nagah">
-    <meta name="robots" content="index, follow">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://mahmoudnagah999.github.io/myPortofolio/">
-    
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://mahmoudnagah999.github.io/myPortofolio/">
-    <meta property="og:title" content="Mahmoud Nagah | Backend Engineer | PHP & Laravel">
-    <meta property="og:description" content="Backend Engineer specializing in PHP/Laravel, with 4+ years of experience building and maintaining production SaaS and enterprise systems, REST APIs, secure backend workflows, and complex business logic.">
-    <meta property="og:image" content="https://mahmoudnagah999.github.io/myPortofolio/Imgs/home_img.jpg">
-    <meta property="og:site_name" content="Mahmoud Nagah Portfolio">
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://mahmoudnagah999.github.io/myPortofolio/">
-    <meta property="twitter:title" content="Mahmoud Nagah | Backend Engineer | PHP & Laravel">
-    <meta property="twitter:description" content="Backend Engineer specializing in PHP/Laravel, with 4+ years of experience building production SaaS and enterprise systems.">
-    <meta property="twitter:image" content="https://mahmoudnagah999.github.io/myPortofolio/Imgs/home_img.jpg">
-    
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Mahmoud Nagah",
-        "jobTitle": "Backend Engineer",
-        "url": "https://mahmoudnagah999.github.io/myPortofolio/",
-        "sameAs": [
-            "https://linkedin.com/in/mahmoud-nagah-mn999/",
-            "https://github.com/MahmoudNagah999"
-        ],
-        "knowsAbout": ["PHP", "Laravel", "REST APIs", "MySQL", "Backend Architecture", "JWT", "PHPUnit", "Pest"]
-    }
-    </script>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="Imgs/home_img.jpg">
-    
-    <!-- Font-Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Main Css -->
-    <link rel="stylesheet" href="Style/style.css">
-    <title>Mahmoud Nagah | Backend Engineer | PHP & Laravel</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahmoud Nagah | Backend Engineer | PHP &amp; Laravel</title>
+<meta name="description" content="Mahmoud Nagah is a Backend Engineer specializing in PHP and Laravel: REST APIs, multi-tenant SaaS, tenant isolation and security, and query optimization.">
+<link rel="canonical" href="https://mahmoudnagah999.github.io/myPortofolio/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="author" content="Mahmoud Nagah">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="Backend Engineer, PHP, Laravel, REST APIs, Multi-tenant SaaS, MySQL, JWT, Sanctum, Pest, Docker, GitHub Actions">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahmoud Nagah Portfolio">
+<meta property="og:title" content="Mahmoud Nagah | Backend Engineer | PHP &amp; Laravel">
+<meta property="og:description" content="Backend engineer with ~4 years building production Laravel systems: multi-tenant SaaS, a tourism ERP used by 5,000+ users, and a Saudi financial data platform.">
+<meta property="og:url" content="https://mahmoudnagah999.github.io/myPortofolio/">
+<meta property="og:image" content="https://mahmoudnagah999.github.io/myPortofolio/Imgs/home_img.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mahmoud Nagah | Backend Engineer | PHP &amp; Laravel">
+<meta name="twitter:description" content="Backend engineer with ~4 years building production Laravel systems: multi-tenant SaaS, REST APIs, security and performance.">
+<meta name="twitter:image" content="https://mahmoudnagah999.github.io/myPortofolio/Imgs/home_img.jpg">
+<meta name="twitter:url" content="https://mahmoudnagah999.github.io/myPortofolio/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Header Section -->
-    <header class="header" role="banner">
-        <a href="#home" class="logo" aria-label="Mahmoud Nagah - Home"><span>Mahmoud Nagah</span></a>
-        <button class="menu-toggle" id="menu-icon" aria-label="Toggle navigation menu" aria-expanded="false">
-            <i class="fa-solid fa-bars"></i>
-        </button>
+<header class="nav">
+  <a class="brand" href="#home">Mahmoud Nagah</a>
+  <nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#beyond">Karate</a><a href="#contact">Contact</a></nav>
+</header>
 
-        <nav class="navbar" role="navigation" aria-label="Main navigation">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#experience">Experience</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-            <a href="myCV/Mahmoud%20Nagah%20Cv.pdf" class="btn btn-nav" download="Mahmoud_Nagah_CV.pdf" aria-label="Download CV (PDF)">
-                <i class="fa-solid fa-download"></i> CV
-            </a>
-        </nav>
-    </header>
+<main>
+<section class="hero" id="home">
+  <figure class="portrait"><img src="Imgs/home_img.jpg" alt="Mahmoud Nagah, Backend Engineer" onerror="this.parentElement.classList.add('noimg')"><div class="hanko" aria-hidden="true">空手</div></figure>
+  <p class="hello"><b lang="ja">押忍</b>Osu, I’m</p>
+  <div class="name-wrap">
+    <h1 class="name"><span class="ink">Mahmoud Nagah</span></h1>
+    <svg class="brush" viewBox="0 0 800 22" preserveAspectRatio="none" aria-hidden="true">
+      <path pathLength="1" d="M4 13 C110 4 250 20 400 11 S660 16 796 7" stroke-width="7" vector-effect="non-scaling-stroke"/>
+      <path pathLength="1" d="M30 16 C180 10 330 19 480 14 S700 15 770 11" stroke-width="2" opacity=".5" vector-effect="non-scaling-stroke"/>
+    </svg>
+  </div>
+  <p class="lead">Backend engineer with ~4 years building production Laravel systems: a multi-tenant school management SaaS, a tourism ERP used by 5,000+ users, and a Saudi financial data platform.</p>
+  <p class="stackline">PHP and Laravel, REST APIs, multi-tenant SaaS, tenant isolation and security</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">View projects</a>
+    <a class="btn ghost" href="myCV/Mahmoud%20Nagah%20Cv.pdf">Download CV</a>
+  </div>
+  <p class="socials"><a href="https://linkedin.com/in/mahmoud-nagah-mn999/">LinkedIn</a><a href="https://github.com/MahmoudNagah999">GitHub</a><a href="mailto:MahmoudNagah999@gmail.com">Email</a></p>
+</section>
+<section class="belt" aria-label="At a glance">
+  <div class="stats">
+    <div class="stat"><strong>55s → 7s</strong><span>critical flow optimized on Laam</span></div>
+    <div class="stat"><strong>5,000+</strong><span>users on a production ERP</span></div>
+    <div class="stat"><strong>95%</strong><span>test coverage on RYADA</span></div>
+  </div>
+  <div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+</section>
 
-    <!-- Hero Section -->
-    <section class="home" id="home" aria-labelledby="hero-title">
-       <div class="home-content">
-            <p class="hero-eyebrow">Backend Engineer · 4+ Years Experience</p>
-            <h1 id="hero-title">Mahmoud Nagah</h1>
-            <h2 class="hero-headline">PHP &amp; Laravel · REST APIs · MySQL · Scalable Backend Systems</h2>
-            <p class="hero-description">
-                Backend Engineer specializing in PHP/Laravel, with 4+ years of experience building and maintaining production SaaS and enterprise systems, REST APIs, secure backend workflows, and complex business logic.
-            </p>
-            
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">
-                    <i class="fa-solid fa-diagram-project"></i> View Projects
-                </a>
-                <a href="myCV/Mahmoud%20Nagah%20Cv.pdf" class="btn btn-secondary" download="Mahmoud_Nagah_CV.pdf" aria-label="Download CV (PDF)">
-                    <i class="fa-solid fa-download"></i> Download CV
-                </a>
-            </div>
-            
-            <div class="social-media" aria-label="Professional links">
-                <a href="https://linkedin.com/in/mahmoud-nagah-mn999/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
-                    <i class="fa-brands fa-linkedin-in"></i>
-                </a>
-                <a href="https://github.com/MahmoudNagah999" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-                <a href="mailto:MahmoudNagah999@gmail.com" aria-label="Send Email">
-                    <i class="fa-solid fa-envelope"></i>
-                </a>
-            </div>
-       </div>
-       <div class="home-img" aria-hidden="true">
-            <img src="Imgs/home_img.jpg" alt="Mahmoud Nagah - Backend Engineer" loading="eager"> 
-       </div>
-    </section>
+<section class="block" id="projects">
+  <h2>Selected work<small>Kata, techniques refined through repetition</small></h2>
+  <div class="body">
+    <article class="proj feat"><h3>RYADA, multi-tenant SaaS for sports clubs <span class="tag">Open source</span></h3><p class="role">Personal project, designed and built end to end</p>
+      <ul>
+        <li><strong>Problem:</strong> each club’s data must stay isolated, plans must be enforced, and the platform owner needs control and an audit trail.</li>
+        <li><strong>Key decisions:</strong> single database with a <code>club_id</code> global scope and a fail-closed tenancy layer; a route-level test fails the build if any API route skips the tenant middleware.</li>
+        <li><strong>Also:</strong> per-club RBAC (Spatie, Teams mode); plan limits with transactions and row locking; Filament super-admin on a separate guard with an audit log written in the same DB transaction.</li>
+        <li><strong>Result:</strong> 220+ tests at 95% coverage, GitHub Actions CI (Pest on MySQL 8, Pint, Larastan) on a protected <code>main</code>, Docker, and 7 ADRs documenting key decisions.</li>
+        <li><a href="https://github.com/MahmoudNagah999/RYADA">View the code on GitHub</a></li>
+      </ul>
+      <ul class="tags"><li>Laravel 13</li><li>PHP 8.4</li><li>MySQL</li><li>Sanctum</li><li>Filament</li><li>Pest</li><li>Docker</li><li>GitHub Actions</li></ul></article>
+  </div>
+</section>
 
-    <!-- About Section -->
-    <section class="about" id="about" aria-labelledby="about-title">
-        <div class="about-img">
-            <img src="Imgs/about_img.png" alt="Mahmoud Nagah - Backend Engineer" loading="lazy"> 
-        </div>
-    
-        <div class="about-content">
-            <h2 class="heading" id="about-title">
-                About <span>Me</span>
-            </h2>
-            <h3>Backend Engineer</h3>
-            <p>
-                I'm a Backend Engineer specializing in PHP and Laravel, with 4+ years of experience building and maintaining production SaaS and enterprise systems.
-            </p>
-            <p>
-                My experience includes designing REST APIs, backend architecture, authentication and authorization systems, database optimization, complex business workflows, and legacy code refactoring.
-            </p>
-            <p>
-                I've worked on systems supporting multiple dashboards and mobile applications, collaborating closely with frontend, mobile, QA, and business teams.
-            </p>
-            
-            <div class="about-highlights" aria-label="Core strengths">
-                <span class="tech-badge tech-badge-primary"><i class="fa-solid fa-layer-group"></i> Backend Architecture</span>
-                <span class="tech-badge tech-badge-primary"><i class="fa-solid fa-code"></i> REST API Development</span>
-                <span class="tech-badge tech-badge-primary"><i class="fa-solid fa-shield-halved"></i> Authentication &amp; Authorization</span>
-                <span class="tech-badge tech-badge-primary"><i class="fa-solid fa-database"></i> Database &amp; Query Optimization</span>
-                <span class="tech-badge tech-badge-secondary"><i class="fa-solid fa-lock"></i> Security</span>
-                <span class="tech-badge tech-badge-secondary"><i class="fa-solid fa-wrench"></i> Legacy Refactoring</span>
-                <span class="tech-badge tech-badge-secondary"><i class="fa-solid fa-cubes"></i> Clean Code &amp; SOLID</span>
-                <span class="tech-badge tech-badge-secondary"><i class="fa-solid fa-vial"></i> Automated Testing</span>
-            </div>
+<section class="block" id="experience">
+  <h2>Experience<small>Newest first. Belt colors mark the climb from white to black.</small></h2>
+  <div class="body">
+    <article class="job">
+      <span class="chip" style="background:#0c0b0b;border-color:rgba(242,239,233,.55)"></span>
+      <div><h3>Restart Technology</h3><p class="role">Laravel Backend Engineer, Laam school management SaaS (3 web dashboards, 2 mobile apps)</p><p class="when">Jul 2025 – Oct 2026</p><ul><li>Primary backend owner for the Administrative and Parent mobile apps and the Teacher Dashboard.</li><li>Built the core backend for attendance, schedules, teacher assignments and parent–student relationships.</li><li>Delivered the 7-step school onboarding flow, including bulk imports (Laravel Excel, queued jobs) and Nafath (Saudi national identity) verification for parents.</li><li>Cut the final onboarding step from ~55s to 7s (~87%) by eliminating N+1 queries.</li><li>Found through testing and closed a cross-tenant data-access vulnerability by binding school ID to JWT claims.</li><li>Refactored oversized controllers into a Service Layer and covered core workflows with Pest and PHPUnit.</li></ul></div>
+    </article>
+    <article class="job">
+      <span class="chip" style="background:#7a4a2a"></span>
+      <div><h3>Next &amp; Associates</h3><p class="role">Software Engineer</p><p class="when">Sep 2024 – Jul 2025</p><h4>FilmSA, Saudi entertainment content platform</h4><ul><li>Selected Filament for a CRUD-heavy CMS and led the admin dashboard build in Laravel with a Service-layer architecture.</li></ul><h4>Daem, Saudi stock-market data platform</h4><ul><li>Built backend features on Laravel and PostgreSQL.</li><li>Designed a Python/Flask service collecting Saudi Exchange market and sector data, and integrated yfinance for additional market indicators.</li></ul></div>
+    </article>
+    <article class="job">
+      <span class="chip" style="background:#3f7a4a"></span>
+      <div><h3>ETOLV</h3><p class="role">Laravel Developer, tourism ERP live across 100+ departments and 5,000+ users</p><p class="when">Oct 2023 – Sep 2024</p><ul><li>Built Massar Hajj from scratch, a module that speeds up Hajj trip ticketing and booking.</li><li>Implemented trip booking and allocation tracking, including allocated-versus-consumed capacity comparison.</li><li>Maintained and fixed a production legacy Laravel/Lumen backend on Neo4j (Cypher, graph modeling).</li></ul></div>
+    </article>
+    <article class="job">
+      <span class="chip" style="background:#e8c547"></span>
+      <div><h3>CLAVIS</h3><p class="role">PHP Developer, started as Laravel Intern (Jan – Mar 2021)</p><p class="when">Jan 2021 – Nov 2021</p><ul><li>Extended and customized a Vtiger CRM used by social and sports clubs: new features, customizations and bug fixes from business requirements.</li></ul></div>
+    </article>
+  </div>
+</section>
 
-            <div class="about-details">
-                <div>
-                    <p><strong><span>Email:</span></strong> <a href="mailto:MahmoudNagah999@gmail.com">MahmoudNagah999@gmail.com</a></p>
-                    <p><strong><span>GitHub:</span></strong> <a href="https://github.com/MahmoudNagah999" target="_blank" rel="noopener noreferrer">MahmoudNagah999</a></p>
-                    <p><strong><span>LinkedIn:</span></strong> <a href="https://linkedin.com/in/mahmoud-nagah-mn999/" target="_blank" rel="noopener noreferrer">Mahmoud Nagah</a></p>
-                    <p><strong><span>Location:</span></strong> Egypt</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <!-- Experience Section -->
-    <section class="experience" id="experience" aria-labelledby="experience-title">
-        <h2 class="heading" id="experience-title">Work <span>Experience</span></h2>
+<section class="block" id="skills">
+  <h2>Skills<small>Kihon, the fundamentals</small></h2>
+  <dl class="body skills">
+    <div><dt>Backend</dt><dd>PHP, Laravel, Lumen, Filament, Python, Flask</dd></div>
+    <div><dt>Architecture</dt><dd>RESTful APIs, Service Layer, SOLID, Multi-tenancy, Legacy Refactoring, Query Optimization</dd></div>
+    <div><dt>Security</dt><dd>JWT, Sanctum, RBAC, Spatie Permission, Tenant Isolation</dd></div>
+    <div><dt>Databases</dt><dd>MySQL, PostgreSQL, Neo4j (Cypher)</dd></div>
+    <div><dt>Laravel ecosystem</dt><dd>Eloquent ORM, Queues, Laravel Excel</dd></div>
+    <div><dt>Testing</dt><dd>Pest, PHPUnit</dd></div>
+    <div><dt>DevOps and tools</dt><dd>Docker, GitHub Actions, Git, GitHub, GitLab, Jira, Postman</dd></div>
+    <div><dt>Frontend</dt><dd>HTML, CSS, JavaScript; React (currently learning)</dd></div>
+    <div><dt>Integrations</dt><dd>Nafath (Saudi national identity verification), yfinance</dd></div>
+  </dl>
+</section>
 
-        <!-- Education -->
-        <div class="education-container">
-            <div class="education-box">
-                <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
-                <p>Bachelor's Degree in Computers and Artificial Intelligence — Helwan University (January 2021)</p>
-            </div>
-        </div>
-
-        <!-- Timeline -->
-        <div class="timeline-container">
-            <h2 class="subheading">Professional Experience</h2>
-            <div class="timeline" role="list">
-                <!-- Restart Technology -->
-                <div class="timeline-item" role="listitem">
-                    <div class="timeline-date">Jul 2025 — Oct 2026</div>
-                    <div class="timeline-content">
-                        <h3>Restart Technology</h3>
-                        <p class="timeline-role"><em>Laravel Backend Engineer</em> · Laam — School Management SaaS</p>
-                        <ul class="timeline-list">
-                            <li>Built and maintained REST APIs supporting 3 web dashboards and 2 mobile applications.</li>
-                            <li>Owned backend development for Administrative and Parent mobile apps and Teacher Dashboard.</li>
-                            <li>Implemented authentication and authorization workflows with JWT and Spatie Permission.</li>
-                            <li>Improved API security, input validation, and access control.</li>
-                            <li>Investigated and resolved production issues: application logic, database behavior, APIs, and data consistency.</li>
-                            <li>Optimized database queries and backend operations.</li>
-                            <li>Refactored legacy code and reduced technical debt.</li>
-                            <li>Built background jobs with Laravel Queues and data imports with Laravel Excel.</li>
-                            <li>Added and maintained automated tests using PHPUnit and Pest.</li>
-                            <li>Collaborated cross-functionally with frontend, mobile, QA, and business teams.</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span class="tech-badge tech-badge-core">PHP</span>
-                            <span class="tech-badge tech-badge-core">Laravel 10</span>
-                            <span class="tech-badge tech-badge-core">MySQL</span>
-                            <span class="tech-badge">JWT</span>
-                            <span class="tech-badge">Spatie Permission</span>
-                            <span class="tech-badge">REST APIs</span>
-                            <span class="tech-badge">PHPUnit</span>
-                            <span class="tech-badge">Pest</span>
-                            <span class="tech-badge">Laravel Queues</span>
-                            <span class="tech-badge">Laravel Excel</span>
-                        </div>
-                    </div>
-                </div>
-                <!-- Next & Associates -->
-                <div class="timeline-item" role="listitem">
-                    <div class="timeline-date">Sep 2024 — Jun 2025</div>
-                    <div class="timeline-content">
-                        <h3>Next & Associates</h3>
-                        <p class="timeline-role"><em>Software Engineer</em></p>
-                        <ul class="timeline-list">
-                            <li><strong>FilmSA</strong> — Primarily responsible for CMS development and contributed significantly to the CMS implementation.</li>
-                            <li>Recommended and used Filament for CRUD-oriented CMS functionality.</li>
-                            <li>Contributed to the main dashboard development.</li>
-                            <li>Worked with Laravel, Service Pattern, and authentication systems.</li>
-                            <li><strong>DAEM</strong> — Backend development for the Saudi stock-market platform, including integrations and platform support.</li>
-                            <li>Laravel backend development for Saudi stock-market platform.</li>
-                            <li>Built Python/Flask services for scraping and data integration.</li>
-                            <li>Integrated yfinance for market data retrieval.</li>
-                            <li>PostgreSQL data modeling and financial data processing.</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span class="tech-badge tech-badge-core">PHP</span>
-                            <span class="tech-badge tech-badge-core">Laravel</span>
-                            <span class="tech-badge">Filament</span>
-                            <span class="tech-badge">MySQL</span>
-                            <span class="tech-badge">Service Pattern</span>
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">Flask</span>
-                            <span class="tech-badge">PostgreSQL</span>
-                            <span class="tech-badge">yfinance</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ETOLV -->
-                <div class="timeline-item" role="listitem">
-                    <div class="timeline-date">Sep 2023 — Sep 2024</div>
-                    <div class="timeline-content">
-                        <h3>ETOLV</h3>
-                        <p class="timeline-role"><em>Backend Developer</em> · Tourism ERP (100+ departments, 5,000+ end users)</p>
-                        <ul class="timeline-list">
-                            <li>Worked with Laravel/Lumen backend on a production ERP system.</li>
-                            <li>Worked directly with Neo4j — wrote Cypher queries for graph data modeling.</li>
-                            <li>Applied Service Layer architecture across modules.</li>
-                            <li>Implemented roles and permissions system.</li>
-                            <li>Built the Massar Hajj module from scratch.</li>
-                            <li>Translated business requirements into backend functionality.</li>
-                            <li>Implemented Hajj trip booking workflows.</li>
-                            <li>Implemented company Hajj and Umrah balance tracking.</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span class="tech-badge tech-badge-core">PHP</span>
-                            <span class="tech-badge tech-badge-core">Laravel / Lumen</span>
-                            <span class="tech-badge">Neo4j</span>
-                            <span class="tech-badge">Cypher</span>
-                            <span class="tech-badge">Service Layer</span>
-                            <span class="tech-badge">Roles & Permissions</span>
-                        </div>
-                    </div>
-                </div>
-                <!-- ClAVIS BS -->
-                <div class="timeline-item" role="listitem">
-                    <div class="timeline-date">Jan 2021 — Nov 2021</div>
-                    <div class="timeline-content">
-                        <h3>ClAVIS BS</h3>
-                        <p class="timeline-role"><em>PHP Developer (promoted from Laravel Intern).</em></p>
-                        <ul class="timeline-list">
-                            <h3>Laravel Intern: Jan 2021 — Mar 2021.</h3>
-                            <li>Laravel development internship.</li>
-                            <li>PHP/Laravel fundamentals and CRM exposure.</li>
-                            <li>Progressed to PHP Developer role after 3 months.</li>
-                            <h3>PHP Developer: Mar 2021 — Nov 2021.</h3>
-                            <li>PHP/Laravel development.</li>
-                            <li>Vtiger CRM customization for a large social/sports club.</li>
-                            <li>Built CRM workflows and solutions.</li>
-                            <li>WordPress development where required.</li>
-                        </ul>
-                        <div class="tech-stack">
-                            <span class="tech-badge tech-badge-core">PHP</span>
-                            <span class="tech-badge tech-badge-core">Laravel</span>
-                            <span class="tech-badge">Vtiger CRM</span>
-                            <span class="tech-badge">WordPress</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="skills" id="skills" aria-labelledby="skills-title">
-        <h2 class="heading" id="skills-title">Technical <span>Skills</span></h2>
-
-        <div class="skills-grid">
-
-            <!-- Backend - Emphasized -->
-            <div class="skills-card skills-card-core">
-                <div class="skills-card-header">
-                    <i class="fa-solid fa-server"></i>
-                    <h3>Backend</h3>
-                </div>
-                <div class="skills-badges">
-                    <span class="tech-badge tech-badge-lg tech-badge-core">PHP</span>
-                    <span class="tech-badge tech-badge-lg tech-badge-core">Laravel</span>
-                    <span class="tech-badge tech-badge-lg tech-badge-core">REST APIs</span>
-                    <span class="tech-badge tech-badge-lg tech-badge-core">MySQL</span>
-                    <span class="tech-badge">Backend Architecture</span>
-                    <span class="tech-badge">Service Layer</span>
-                </div>
-            </div>
-
-            <!-- Security -->
-            <div class="skills-card">
-                <div class="skills-card-header">
-                    <i class="fa-solid fa-shield-halved"></i>
-                    <h3>Security</h3>
-                </div>
-                <div class="skills-badges">
-                    <span class="tech-badge">Authentication</span>
-                    <span class="tech-badge">Authorization</span>
-                    <span class="tech-badge tech-badge-core">JWT</span>
-                    <span class="tech-badge">RBAC</span>
-                    <span class="tech-badge">API Security</span>
-                    <span class="tech-badge">Input Validation</span>
-                </div>
-            </div>
-
-            <!-- Engineering -->
-            <div class="skills-card">
-                <div class="skills-card-header">
-                    <i class="fa-solid fa-gears"></i>
-                    <h3>Engineering</h3>
-                </div>
-                <div class="skills-badges">
-                    <span class="tech-badge">Clean Code</span>
-                    <span class="tech-badge">SOLID</span>
-                    <span class="tech-badge">Design Patterns</span>
-                    <span class="tech-badge">Legacy Refactoring</span>
-                    <span class="tech-badge">Query Optimization</span>
-                    <span class="tech-badge">Database Design</span>
-                </div>
-            </div>
-
-            <!-- Testing -->
-            <div class="skills-card">
-                <div class="skills-card-header">
-                    <i class="fa-solid fa-vial-circle-check"></i>
-                    <h3>Testing</h3>
-                </div>
-                <div class="skills-badges">
-                    <span class="tech-badge tech-badge-core">PHPUnit</span>
-                    <span class="tech-badge tech-badge-core">Pest</span>
-                    <span class="tech-badge">Unit Testing</span>
-                    <span class="tech-badge">Automated Testing</span>
-                </div>
-            </div>
-
-            <!-- Laravel Ecosystem -->
-            <div class="skills-card">
-                <div class="skills-card-header">
-                    <i class="fa-brands fa-laravel"></i>
-                    <h3>Laravel Ecosystem</h3>
-                </div>
-                <div class="skills-badges">
-                    <span class="tech-badge">Laravel Queues</span>
-                    <span class="tech-badge">Laravel Excel</span>
-                    <span class="tech-badge">Spatie Permission</span>
-                    <span class="tech-badge">Filament</span>
-                </div>
-            </div>
-
-            <!-- Tools -->
-            <div class="skills-card">
-                <div class="skills-card-header">
-                    <i class="fa-solid fa-screwdriver-wrench"></i>
-                    <h3>Tools</h3>
-                </div>
-                <div class="skills-badges">
-                    <span class="tech-badge">Git</span>
-                    <span class="tech-badge">GitHub</span>
-                    <span class="tech-badge">GitLab</span>
-                    <span class="tech-badge">Postman</span>
-                    <span class="tech-badge">VS Code</span>
-                </div>
-            </div>
-
-            <!-- Additional -->
-            <div class="skills-card skills-card-wide">
-                <div class="skills-card-header">
-                    <i class="fa-solid fa-plus"></i>
-                    <h3>Additional Technologies</h3>
-                </div>
-                <div class="skills-badges">
-                    <span class="tech-badge">PostgreSQL</span>
-                    <span class="tech-badge">Neo4j</span>
-                    <span class="tech-badge">Cypher</span>
-                    <span class="tech-badge">Python</span>
-                    <span class="tech-badge">Flask</span>
-                    <span class="tech-badge">JavaScript</span>
-                    <span class="tech-badge">Vtiger CRM</span>
-                    <span class="tech-badge">WordPress</span>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Engineering Focus Section -->
-    <section class="engineering-focus" id="engineering-focus" aria-labelledby="eng-title">
-        <h2 class="heading" id="eng-title">Engineering <span>Focus</span></h2>
-
-        <div class="focus-grid">
-            <article class="focus-card">
-                <div class="focus-icon"><i class="fa-solid fa-sitemap"></i></div>
-                <h3>Backend Architecture</h3>
-                <p>Service Layer, modular backend design, separation of concerns, and maintainable system boundaries.</p>
-            </article>
-
-            <article class="focus-card">
-                <div class="focus-icon"><i class="fa-solid fa-plug"></i></div>
-                <h3>API Development</h3>
-                <p>REST APIs, authentication flows, authorization, validation, and robust API workflow design.</p>
-            </article>
-
-            <article class="focus-card">
-                <div class="focus-icon"><i class="fa-solid fa-lock"></i></div>
-                <h3>Security</h3>
-                <p>Authentication, authorization, JWT, access control, input validation, and IDOR prevention.</p>
-            </article>
-
-            <article class="focus-card">
-                <div class="focus-icon"><i class="fa-solid fa-gauge-high"></i></div>
-                <h3>Performance</h3>
-                <p>Query optimization, database-heavy operations, indexing, and production performance issue resolution.</p>
-            </article>
-
-            <article class="focus-card">
-                <div class="focus-icon"><i class="fa-solid fa-code"></i></div>
-                <h3>Code Quality</h3>
-                <p>Clean Code, SOLID principles, design patterns, refactoring, and technical debt reduction.</p>
-            </article>
-
-            <article class="focus-card">
-                <div class="focus-icon"><i class="fa-solid fa-vial"></i></div>
-                <h3>Testing</h3>
-                <p>PHPUnit and Pest for automated testing — unit tests and coverage for business rules.</p>
-            </article>
-        </div>
-    </section>
-    
-    <!-- Projects Section -->
-    <section class="projects" id="projects" aria-labelledby="projects-title">
-        <h2 class="heading" id="projects-title">Key <span>Projects</span></h2>
-
-        <div class="projects-grid">
-
-            <!-- Laam - FEATURED -->
-            <article class="project-card project-featured">
-                <div class="featured-badge" aria-label="Featured Project">
-                    <i class="fa-solid fa-star"></i> FEATURED PROJECT
-                </div>
-                <div class="project-card-header">
-                    <h3>Laam — School Management SaaS</h3>
-                    <p class="project-role">Role:Laravel Backend Engineer</p>
-                </div>
-                <p class="project-desc">Production school-management SaaS platform supporting multiple dashboards and mobile applications.</p>
-                <ul class="project-contributions">
-                    <li>REST APIs powering 3 web dashboards + 2 mobile apps.</li>
-                    <li>JWT auth, RBAC, and API security hardening.</li>
-                    <li>Query optimization + legacy refactoring.</li>
-                    <li>PHPUnit &amp; Pest test coverage; queues + data imports.</li>
-                </ul>
-                <div class="project-tech">
-                    <span class="tech-badge tech-badge-core">Laravel 10</span>
-                    <span class="tech-badge tech-badge-core">PHP</span>
-                    <span class="tech-badge tech-badge-core">MySQL</span>
-                    <span class="tech-badge">JWT</span>
-                    <span class="tech-badge">PHPUnit</span>
-                    <span class="tech-badge">Pest</span>
-                </div>
-                <button class="btn btn-outline project-detail-btn" data-project="laam" aria-expanded="false" aria-controls="project-modal">
-                    View Details <i class="fa-solid fa-arrow-right"></i>
-                </button>
-            </article>
-
-            <!-- FilmSA -->
-            <article class="project-card">
-                <div class="project-card-header">
-                    <h3>FilmSA</h3>
-                    <p class="project-role">Role: Software Engineer</p>
-                </div>
-                <p class="project-desc">Saudi entertainment and content-sector platform for industry professionals.</p>
-                <ul class="project-contributions">
-                    <li>Primarily responsible for CMS development.</li>
-                    <li>Contributed significantly to the CMS implementation.</li>
-                    <li>Recommended and built Filament-based CMS.</li>
-                    <li>Dashboard development + authentication.</li>
-                    <li>Service Pattern architecture.</li>
-                </ul>
-                <div class="project-tech">
-                    <span class="tech-badge tech-badge-core">PHP</span>
-                    <span class="tech-badge tech-badge-core">Laravel</span>
-                    <span class="tech-badge">Filament</span>
-                    <span class="tech-badge">MySQL</span>
-                </div>
-                <button class="btn btn-outline project-detail-btn" data-project="filmsa" aria-expanded="false" aria-controls="project-modal">
-                    View Details <i class="fa-solid fa-arrow-right"></i>
-                </button>
-            </article>
-
-            <!-- ETOLV -->
-            <article class="project-card">
-                <div class="project-card-header">
-                    <h3>ETOLV — Tourism ERP</h3>
-                    <p class="project-role">Role: Backend Developer</p>
-                </div>
-                <p class="project-desc">Production tourism ERP serving 100+ departments and 5,000+ end users.</p>
-                <ul class="project-contributions">
-                    <li>Massar Hajj module built from scratch.</li>
-                    <li>Hajj booking workflow + balance tracking.</li>
-                    <li>Neo4j graph modeling + Cypher queries.</li>
-                    <li>Service Layer + roles &amp; permissions.</li>
-                </ul>
-                <div class="project-tech">
-                    <span class="tech-badge tech-badge-core">PHP</span>
-                    <span class="tech-badge tech-badge-core">Laravel/Lumen</span>
-                    <span class="tech-badge">Neo4j</span>
-                    <span class="tech-badge">Cypher</span>
-                </div>
-                <button class="btn btn-outline project-detail-btn" data-project="etolv" aria-expanded="false" aria-controls="project-modal">
-                    View Details <i class="fa-solid fa-arrow-right"></i>
-                </button>
-            </article>
-
-            <!-- DAEM -->
-            <article class="project-card">
-                <div class="project-card-header">
-                    <h3>DAEM — Stock Market Platform</h3>
-                    <p class="project-role">Role: Backend Development</p>
-                </div>
-                <p class="project-desc">Saudi stock-market platform integrating market data from multiple sources.</p>
-                <ul class="project-contributions">
-                    <li>Laravel backend + PostgreSQL modeling.</li>
-                    <li>Python/Flask scraping services.</li>
-                    <li>yfinance market data integration.</li>
-                    <li>Financial data processing pipelines.</li>
-                </ul>
-                <div class="project-tech">
-                    <span class="tech-badge tech-badge-core">Laravel</span>
-                    <span class="tech-badge tech-badge-core">PHP</span>
-                    <span class="tech-badge">Python</span>
-                    <span class="tech-badge">Flask</span>
-                    <span class="tech-badge">PostgreSQL</span>
-                </div>
-                <button class="btn btn-outline project-detail-btn" data-project="daem" aria-expanded="false" aria-controls="project-modal">
-                    View Details <i class="fa-solid fa-arrow-right"></i>
-                </button>
-            </article>
-
-            <!-- ClAVIS BS -->
-            <article class="project-card">
-                <div class="project-card-header">
-                    <h3>ClAVIS BS — CRM Solutions</h3>
-                    <p class="project-role">Role: PHP Developer (promoted from Laravel Intern).</p>
-                </div>
-                <p class="project-desc">CRM customization and development for social and sports club management.</p>
-                <ul class="project-contributions">
-                    <li>Vtiger CRM customization.</li>
-                    <li>CRM workflows for a large social/sports club.</li>
-                    <li>Laravel/PHP custom development.</li>
-                    <li>WordPress work where required.</li>
-                </ul>
-                <div class="project-tech">
-                    <span class="tech-badge tech-badge-core">PHP</span>
-                    <span class="tech-badge tech-badge-core">Laravel</span>
-                    <span class="tech-badge">Vtiger CRM</span>
-                    <span class="tech-badge">WordPress</span>
-                </div>
-                <button class="btn btn-outline project-detail-btn" data-project="clavis" aria-expanded="false" aria-controls="project-modal">
-                    View Details <i class="fa-solid fa-arrow-right"></i>
-                </button>
-            </article>
-
-        </div>
-    </section>
-
-    <!-- Project Detail Modal -->
-    <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-        <div class="modal-content" role="document">
-            <button class="modal-close" id="modal-close" aria-label="Close project details">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-            <div id="modal-body">
-                <!-- Dynamically populated by JS -->
-            </div>
-        </div>
+<section class="block" id="about">
+  <h2>About<small>Who I am</small></h2>
+  <div class="body about-grid">
+    <div>
+      <p>I build backend systems that have to be correct under real conditions: tenant isolation that can’t leak, queries that stay fast, and code other engineers can change safely.</p>
+      <p>I specialize in PHP and Laravel, REST API design, security (JWT, Sanctum, RBAC) and refactoring legacy code into tested services. Bachelor’s degree in Computers and Artificial Intelligence, Helwan University (2021).</p>
+      <dl class="facts"><div><dt>Email</dt><dd><a href="mailto:MahmoudNagah999@gmail.com">MahmoudNagah999@gmail.com</a></dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/MahmoudNagah999">MahmoudNagah999</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/mahmoud-nagah-mn999/">Mahmoud Nagah</a></dd></div><div><dt>Location</dt><dd>Cairo, Egypt</dd></div></dl>
     </div>
+    <img class="about-img" src="Imgs/about_img.png" alt="Mahmoud Nagah, Backend Engineer" loading="lazy" onerror="this.remove()">
+  </div>
+</section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-        <h2 class="heading" id="contact-title">Let's Build Something <span>Reliable</span></h2>
+<section class="block" id="beyond">
+  <h2>Karate<small>Beyond the code</small></h2>
+  <div class="body">
+    <p>Karate shaped how I work. I hold a Dan-3 black belt, competed, and later became a referee. For 10+ years I’ve coached kata to youth athletes at Talae El Zeitoun Club Academy.</p>
+    <p class="muted">Kata taught me to repeat a technique until it’s clean, and coaching taught me to explain it to someone else. I try to bring both to my code and my team.</p>
+  </div>
+</section>
 
-        <div class="contact-content">
-            <p class="contact-lead">
-                I'm open to Backend Engineer opportunities focused on PHP, Laravel, APIs, and backend systems.
-            </p>
+<section class="block" id="contact">
+  <h2>Contact<small>Let’s talk</small></h2>
+  <div class="body">
+    <p class="big">Let’s build something reliable.</p>
+    <p>Available immediately for Backend Engineer roles focused on PHP, Laravel, APIs and multi-tenant systems.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:MahmoudNagah999@gmail.com">Email</a>
+      <a class="btn ghost" href="https://linkedin.com/in/mahmoud-nagah-mn999/">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/MahmoudNagah999">GitHub</a>
+      <a class="btn ghost" href="myCV/Mahmoud%20Nagah%20Cv.pdf">Download CV</a>
+    </div>
+  </div>
+</section>
+</main>
 
-            <div class="contact-buttons">
-                <a href="mailto:MahmoudNagah999@gmail.com" class="btn btn-primary">
-                    <i class="fa-solid fa-envelope"></i> Email
-                </a>
-                <a href="https://linkedin.com/in/mahmoud-nagah-mn999/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                </a>
-                <a href="https://github.com/MahmoudNagah999" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                    <i class="fa-brands fa-github"></i> GitHub
-                </a>
-                <a href="myCV/Mahmoud%20Nagah%20Cv.pdf" class="btn btn-cv" download="Mahmoud_Nagah_CV.pdf">
-                    <i class="fa-solid fa-download"></i> Download CV
-                </a>
-            </div>
-
-            <div class="contact-links">
-                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:MahmoudNagah999@gmail.com">MahmoudNagah999@gmail.com</a></p>
-                <p><i class="fa-brands fa-linkedin"></i> <a href="https://linkedin.com/in/mahmoud-nagah-mn999/" target="_blank" rel="noopener noreferrer">linkedin.com/in/mahmoud-nagah-mn999</a></p>
-                <p><i class="fa-brands fa-github"></i> <a href="https://github.com/MahmoudNagah999" target="_blank" rel="noopener noreferrer">github.com/MahmoudNagah999</a></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer Section -->
-    <footer class="footer" role="contentinfo">
-        <div class="footer-text">
-            <p>&copy; 2026 Mahmoud Nagah. Backend Engineer — PHP / Laravel / REST APIs / MySQL.</p>
-        </div>
-        <div class="footer-iconTop">
-            <a href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
-        </div>
-    </footer>
-    
-    <!-- Scroll Reveal Js -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <!-- Main Js -->
-    <script src="Js/main.js"></script>
+<footer><span>© 2026 Mahmoud Nagah. Backend Engineer, PHP / Laravel / REST APIs / Multi-tenant SaaS.</span><span><b lang="ja">押忍</b> Osu</span></footer>
 </body>
 </html>
