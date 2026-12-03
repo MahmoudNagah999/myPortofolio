@@ -10,7 +10,8 @@
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--bg:#f2efe9;--fg:#1f1d1c;--muted:#5d5852;--line:rgba(31,29,28,.2)}}
 :root[data-theme="light"]{color-scheme:light;--bg:#f2efe9;--fg:#1f1d1c;--muted:#5d5852;--line:rgba(31,29,28,.2)}
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:4rem;scroll-behavior:smooth}
+/* Header height drives the anchor offset; Js/nav-sticky.js keeps --nav-h in sync with the real navbar height */
+html{--nav-h:4.1rem;scroll-padding-top:calc(var(--nav-h,4.1rem) + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
@@ -20,6 +21,11 @@ ul{margin:0;padding:0;list-style:none}
 .brand{font-family:var(--display);font-weight:800;font-size:1.1rem;white-space:nowrap}
 .nav nav{display:flex;gap:1.3rem;font-size:.95rem;color:var(--muted);overflow-x:auto}
 .nav nav a:hover{color:var(--fg)}
+
+/* Sticky navbar: pins the header to the viewport top (works because html/body have no overflow:hidden) */
+.nav{position:sticky;top:0;z-index:1000;background:var(--bg);border-bottom:1px solid transparent;transition:border-bottom-color .2s ease}
+/* Hairline divider that only appears once the page is scrolled (class toggled by Js/nav-sticky.js) */
+.nav.is-scrolled{border-bottom-color:rgba(26,26,26,.12)}
 
 .hero{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:calc(100svh - 11rem);padding:2rem var(--pad) 3rem}
 .hello{font-size:1.05rem;color:var(--muted);margin:0 0 .6rem}
@@ -44,7 +50,8 @@ ul{margin:0;padding:0;list-style:none}
 .stripes i{display:block;width:7px;height:44px;background:var(--gold);border-radius:1px}
 
 section.block{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:1rem 4rem;padding:5rem var(--pad);border-bottom:1px solid var(--line)}
-.block h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.1;align-self:start;position:sticky;top:1.5rem}
+/* Sticky section titles offset below the pinned header so they stay visible while scrolling */
+.block h2{margin:0;font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.1;align-self:start;position:sticky;top:calc(var(--nav-h,4.1rem) + 1.25rem)}
 .block h2 small{display:block;margin-top:.4rem;font-family:var(--body);font-weight:400;font-size:.9rem;color:var(--muted)}
 .body p{margin:0 0 1rem;max-width:42rem;font-size:1.08rem}
 .body p.muted{color:var(--muted);font-size:1rem}

@@ -40,19 +40,16 @@
     });
 
     /* --------------------------------------------------------
-     * 2. SCROLL: STICKY HEADER + ACTIVE NAV LINK
+     * 2. SCROLL: ACTIVE NAV LINK
      * -------------------------------------------------------- */
     const sections = document.querySelectorAll('section[id]');
     const navAnchors = document.querySelectorAll('header nav a[href^="#"]');
-    const header = document.querySelector('header');
 
     function onScroll() {
         const scrollY = window.pageYOffset;
 
-        // Sticky header
-        if (header) {
-            header.classList.toggle('sticky', scrollY > 100);
-        }
+        // Removed the old header.classList.toggle('sticky', ...) block: sticky is pure CSS (.nav)
+        // and the scrolled border class is owned by Js/nav-sticky.js, so this file never touches the header.
 
         // Active nav link
         sections.forEach(function (current) {
