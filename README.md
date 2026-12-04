@@ -7,7 +7,7 @@ Static site (HTML + CSS, no build step). Hosted on GitHub Pages.
 - `css/style.css` all styles and design tokens (colors at the top of the file)
 - `favicon.svg` red hanko icon
 - `Imgs/` put `home_img.jpg` here (used as the social share image)
-- `myCV/` put `Mahmoud Nagah Cv.pdf` here (the CV buttons link to it)
+- `myCV/` put `Mahmoud_Nagah_cv.pdf` here (the CV buttons link to it; keep this exact casing)
 
 ## Run locally
 Option 1: double-click `index.html`.

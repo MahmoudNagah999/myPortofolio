@@ -1,14 +1,12 @@
 :root{
-  color-scheme:dark;
-  --bg:#211f1e; --fg:#f2efe9; --muted:#a8a29a; --line:rgba(242,239,233,.16);
+  color-scheme:light;
+  --bg:#f2efe9; --fg:#1f1d1c; --muted:#5d5852; --line:rgba(31,29,28,.2);
   --red:#c1272d; --gold:#c8a45a; --belt:#0c0b0b;
   --display:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;
   --body:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --pad:clamp(1.25rem,5vw,4rem);
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--bg:#f2efe9;--fg:#1f1d1c;--muted:#5d5852;--line:rgba(31,29,28,.2)}}
-:root[data-theme="light"]{color-scheme:light;--bg:#f2efe9;--fg:#1f1d1c;--muted:#5d5852;--line:rgba(31,29,28,.2)}
 *,*::before,*::after{box-sizing:inherit}
 /* Header height drives the anchor offset; Js/nav-sticky.js keeps --nav-h in sync with the real navbar height */
 html{--nav-h:4.1rem;scroll-padding-top:calc(var(--nav-h,4.1rem) + env(safe-area-inset-top,0px));scroll-behavior:smooth}
